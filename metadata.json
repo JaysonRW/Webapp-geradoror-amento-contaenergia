@@ -1,0 +1,7 @@
+{
+  "name": "SolarGen - Proposta Instantânea",
+  "description": "App de automação para vendedores de energia solar com leitura de conta por IA e integração com CRM.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
